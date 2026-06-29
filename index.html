@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpareMax — Under Maintenance</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      min-height: 100vh;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f7f8fa;
+      color: #1a1a2e;
+    }
+
+    .logo {
+      width: 180px;
+      max-width: 50%;
+      padding: 1.75rem 2rem;
+    }
+
+    .content {
+      background-color: white;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem 1.5rem;
+    }
+
+    .maintenance-image {
+      width: 480px;
+      max-width: 90%;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+      color: #888;
+    }
+
+    @media (max-width: 600px) {
+      .logo { padding: 1.25rem 1.5rem; }
+      footer { font-size: 0.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <img class="logo" src="sparemax logo color.png" alt="SpareMax logo" />
+
+  <main class="content">
+    <img class="maintenance-image" src="maintenance.jpg" alt="Under maintenance" />
+  </main>
+
+  <footer>
+    &copy; 2026 SpareMax. All rights reserved.
+  </footer>
+</body>
+</html>
